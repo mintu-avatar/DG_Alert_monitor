@@ -1,0 +1,81 @@
+{
+	"info": {
+		"_postman_id": "20bab0a8-1729-42c7-b02d-4447f2136e96",
+		"name": "Electricity_API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "44472807",
+		"_collection_link": "https://mintu-1239480.postman.co/workspace/mintu's-Workspace~391dbf75-173b-490d-802e-c07e772b38c0/collection/44472807-20bab0a8-1729-42c7-b02d-4447f2136e96?action=share&source=collection_link&creator=44472807"
+	},
+	"item": [
+		{
+			"name": "http://183.83.217.219:8091/api/Dashboard/GetLiveUpdates",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJVc2VySUQiOjI0LCJVc2VyTmFtZSI6Ild0M0xyV3ZqUUZqa2NVRWp4S3JieXc9PSIsIlBhc3N3b3JkIjoiZGloeDQ4NGtMd0EzNkZRbFFaUEJBQT09IiwiRW1haWxJRCI6ImJpb25lbGVjdHJpY2l0eWJpbGxAZ21haWwuY29tIiwiQ29tcGFueU5hbWUiOiIiLCJNb2JpbGVObyI6Ijk2MTg5OTY2NTUiLCJBZGRyZXNzMSI6IkJvbGxpbmVuaSBCaW9uIiwiQWRkcmVzczIiOiIiLCJGbGF0SWQiOiIyMyIsIkZsYXROYW1lIjoiS29sbHUgVmFydW5tYWhhcnNoaSIsImlhdCI6MTc3NDQwNDkzNSwiZXhwIjoxNzc2OTk2OTM1fQ.94U-gr4dozFTv602Aifm0Yy3a8i_3YOuv-w4Qi5I5YRVttf6uBj7WhQIrVF45GlMYdqKHcXog55sY47Gyp9WTA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Charset",
+						"value": "UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "/",
+						"type": "text"
+					},
+					{
+						"key": "Connection",
+						"value": "keep-alive",
+						"type": "text"
+					},
+					{
+						"key": "User-Agent",
+						"value": "ElNetPPS/5.7 (com.elmeasure.elnetpps.iosapp; build:18; iOS 26.3.1) Alamofire/5.0.5",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "InputType",
+							"value": "oXLjqdCNoKGT4cnWSN1WZrpUhI7db0MJ/kGwtTrlFGw=",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://183.83.217.219:8091/api/Dashboard/GetLiveUpdates",
+					"protocol": "http",
+					"host": [
+						"183",
+						"83",
+						"217",
+						"219"
+					],
+					"port": "8091",
+					"path": [
+						"api",
+						"Dashboard",
+						"GetLiveUpdates"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,15 @@
+{
+    "Status": "Success",
+    "Message": "Data Available",
+    "Data": {
+        "Supply": 0,
+        "PresentLoad": 0.48,
+        "Balance": 3866.14,
+        "EB": 10408.38,
+        "DG": 90.2,
+        "SanctionEB": 52.0,
+        "SanctionDG": 52.0,
+        "UpdatedOn": "27-03-2026 22:50:00",
+        "Solar": 0.0
+    }
+}
